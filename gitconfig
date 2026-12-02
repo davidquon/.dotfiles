@@ -2,7 +2,6 @@
 	name = CHANGE_HERE
 	email = CHANGE_HERE
 [core]
-	excludesfile = /Users/CHANGE_HERE/.gitignore
   autocrlf = false
   whitespace = fix
   pager = less -+$LESS -i -R
@@ -39,6 +38,7 @@
   bg = bisect good
   bs = bisect skip
   today = !git log --since=midnight --author=\"$(git config user.name)\" --oneline
+  last = log -1 HEAD
 [push]
   default = tracking
 [merge "tool"]
@@ -48,5 +48,7 @@
   auto = 0
 [clean]
   requireForce = false
-[credential]
-  helper = osxkeychain
+[init]
+	defaultBranch = main
+[pull]
+	rebase = false
